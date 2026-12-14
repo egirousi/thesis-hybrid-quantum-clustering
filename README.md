@@ -238,46 +238,6 @@ All hardware jobs are switched off by default. Switch them on one by one in the 
 
 ---
 
-## FAQ
-
-<details>
-<summary><b>Does this show a quantum advantage?</b></summary>
-
-<br>
-
-No, not on classical data. A classical computer computes the same distances exactly and faster. The work measures the cost of the quantum version and how much of it can be saved. Notebook 06b shows a setting with quantum data in which measuring two copies jointly (swap test) needs far fewer copies than measuring each state first.
-
-</details>
-
-<details>
-<summary><b>Why does a notebook stop with a SHA-256 error?</b></summary>
-
-<br>
-
-Either a dataset file changed, or the shared code cell differs from the one in notebook 00. Run notebook 00 again, and keep the shared code cell identical in all notebooks.
-
-</details>
-
-<details>
-<summary><b>Where are the results?</b></summary>
-
-<br>
-
-In `thesis_experiments/results/`, one folder per notebook, with `tables/`, `figures/`, `raw_results/`, a `summary.txt` and a `manifest.json`. This folder is created when you run the notebooks and is not part of the repository.
-
-</details>
-
-<details>
-<summary><b>Can I run notebook 03 without spending QPU time?</b></summary>
-
-<br>
-
-Yes. With all job switches off it connects (if `CONNECT_TO_IBM = True`), transpiles the circuits and simulates them with the device noise model. Jobs that already ran are loaded from their saved results.
-
-</details>
-
----
-
 ## Data
 
 The datasets come from [ADBench](https://github.com/Minqi824/ADBench) and are downloaded by notebook 00. Please cite ADBench if you use them.
