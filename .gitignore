@@ -1,0 +1,11 @@
+# data, results and job records are created locally by the notebooks
+thesis_experiments/
+*.bak
+.ipynb_checkpoints/
+__pycache__/
+*.zip
+
+# never commit credentials
+.env
+qiskit-ibm.json
+*credentials*
