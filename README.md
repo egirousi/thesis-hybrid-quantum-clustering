@@ -241,15 +241,6 @@ All hardware jobs are switched off by default. Switch them on one by one in the 
 ## FAQ
 
 <details>
-<summary><b>Does this show a quantum advantage?</b></summary>
-
-<br>
-
-No, not on classical data. A classical computer computes the same distances exactly and faster. The work measures the cost of the quantum version and how much of it can be saved. Notebook 06b shows a setting with quantum data in which measuring two copies jointly (swap test) needs far fewer copies than measuring each state first.
-
-</details>
-
-<details>
 <summary><b>Why does a notebook stop with a SHA-256 error?</b></summary>
 
 <br>
